@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jejak Ilmuwan Muslim Dunia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&family=Noto+Serif:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<header>
+  <div style="position:absolute;left:20px;top:20px;">
+    <button onclick="toggleMenu()" class="menu-btn">☰</button>
+    <span class="menu-label">menu</span>
+  </div>
+
+  <div class="header-ornament" aria-hidden="true">
+    <div class="ornament-line"></div>
+    <div class="ornament-diamond"></div>
+    <svg width="36" height="36" viewBox="0 0 80 80" fill="none">
+      <polygon points="40,4 48,30 74,30 53,47 61,73 40,57 19,73 27,47 6,30 32,30" fill="#C9A96E"/>
+    </svg>
+    <div class="ornament-diamond"></div>
+    <div class="ornament-line"></div>
+  </div>
+
+  <h1>Jejak Ilmuwan Muslim Dunia</h1>
+  <p class="tagline">Perjalanan Tokoh yang Mengubah Ilmu Pengetahuan Dunia</p>
+
+  <nav class="header-nav">
+    <a class="nav-link" href="#statistik">Statistik</a>
+    <a class="nav-link" href="#tentang">Tentang</a>
+    <a class="nav-link" href="#tokoh">Tokoh</a>
+    <a class="nav-link" href="#kutipan">Kutipan</a>
+    <a class="nav-link" href="#timeline">Linimasa</a>
+  </nav>
+</header>
+
+<!-- STATISTIK -->
+<section id="statistik" class="stats-section">
+  <div class="stats-inner">
+    <div class="stat-item"><span class="stat-num">8</span><span class="stat-label">Tokoh Cendekiawan</span></div>
+    <div class="stat-item"><span class="stat-num">7</span><span class="stat-label">Bidang Ilmu</span></div>
+    <div class="stat-item"><span class="stat-num">24+</span><span class="stat-label">Karya Utama</span></div>
+    <div class="stat-item"><span class="stat-num">5 Abad</span><span class="stat-label">Masa Kejayaan</span></div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section id="tentang" class="intro-section">
+  <div class="intro-inner">
+    <div class="intro-heading">
+      <span class="section-eyebrow">Tentang Proyek</span>
+      <h2>Peran Ilmuwan Muslim dalam Perkembangan Ilmu Pengetahuan</h2>
+    </div>
+    <div class="intro-text">
+      <p>Antara abad ke-8 hingga ke-13 Masehi...</p>
+      <p>Website ini menampilkan profil singkat tokoh-tokoh...</p>
+    </div>
+  </div>
+</section>
+
+<!-- TOKOH -->
+<section id="tokoh">
+  <div class="search-wrapper">
+    <input type="text" id="searchInput" placeholder="Cari tokoh..." />
+  </div>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">Semua</button>
+    <button class="filter-btn" data-filter="matematika">Matematika</button>
+    <button class="filter-btn" data-filter="kedokteran">Kedokteran</button>
+    <button class="filter-btn" data-filter="filsafat">Filsafat</button>
+    <button class="filter-btn" data-filter="astronomi">Astronomi</button>
+    <button class="filter-btn" data-filter="geografi">Geografi</button>
+    <button class="filter-btn" data-filter="kimia">Kimia</button>
+    <button class="filter-btn" data-filter="optik">Optik</button>
+  </div>
+
+  <div class="section-label">
+    <div class="section-label-inner">
+      <span>Daftar Tokoh</span>
+      <span class="count" id="countLabel">8 tokoh</span>
+    </div>
+  </div>
+
+  <main class="grid-section" id="grid"></main>
+</section>
+
+<!-- KUTIPAN -->
+<section id="kutipan" class="quote-section">
+  <div class="quote-inner">
+    <blockquote id="quoteText"></blockquote>
+    <p class="quote-attr" id="quoteAttr"></p>
+    <div id="quoteDots"></div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" class="timeline-section">
+  <div class="timeline-header">
+    <h2>Urutan Kronologi Tokoh</h2>
+  </div>
+  <div class="timeline" id="timelineContainer"></div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-bottom">
+    <p>© 2026 Jejak Ilmuwan Muslim Dunia</p>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose">✕</button>
+
+    <div class="modal-content">
+      <div class="modal-left">
+        <div class="modal-image" id="modalImage"></div>
+      </div>
+
+      <div class="modal-right">
+        <h3 id="modalTitle"></h3>
+        <p id="modalMeta"></p>
+        <p id="modalBio"></p>
+
+        <h4>Karya</h4>
+        <ul id="modalWorks"></ul>
+
+        <p id="modalSource"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
